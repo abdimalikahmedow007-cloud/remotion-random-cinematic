@@ -1,0 +1,22 @@
+{
+  "name": "remotion-random-cinematic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 35-second cinematic space film built with Remotion.",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Cosmos public/cosmos-beyond-the-known.mp4",
+    "still": "remotion still src/index.ts Cosmos public/cosmos-poster.png --frame=525",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "remotion": "4.0.551",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "typescript": "5.7.3"
+  }
+}
